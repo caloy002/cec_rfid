@@ -357,10 +357,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['schedule_id'])) {
         transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
-    .btn-history:hover {
+    /* Keep hover/active state visually consistent with the default button color */
+    .btn-history:hover,
+    .btn-history:active {
+        background: var(--deep-black);
+        color: var(--gold-yellow);
         transform: translateY(-2px);
         box-shadow: 0 6px 16px rgba(0,0,0,0.25);
-        color: var(--gold-yellow);
+        border: none;
     }
 
     .btn-history:focus {

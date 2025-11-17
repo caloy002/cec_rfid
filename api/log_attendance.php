@@ -18,7 +18,7 @@ $host = '127.0.0.1';
 $db   = 'cec_attendance';
 $user = 'root';
 $pass = '';
-$port = 3307;
+$port = 3306;
 
 $smtpHost = 'smtp.gmail.com';
 $smtpUsername = 'casingcarlo0@gmail.com';

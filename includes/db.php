@@ -8,7 +8,7 @@ $host = '127.0.0.1';
 $db   = 'cec_attendance';
 $user = 'root';
 $pass = ''; // or your MySQL root password
-$port = 3307;
+$port = 3306;
 
 try {
     $dsn = "mysql:host=$host;port=$port;dbname=$db;charset=utf8mb4";

@@ -1036,6 +1036,7 @@ header {
         <li><a href="class_sched.php"><i class="fas fa-calendar-alt"></i> Class Schedule Management</a></li>
         <li><a href="monitor_attendance.php"><i class="fas fa-chalkboard-teacher"></i> Monitor Faculty Attendance</a></li>
         <li><a href="attendance_report.php"><i class="fas fa-file-alt"></i> Attendance Report</a></li>
+        <li><a href="settings.php"><i class="fas fa-cog"></i> Settings</a></li>
         <li style="margin-top: 20px; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 10px;">
           
         </li>
@@ -1449,7 +1450,7 @@ header {
 </div>
 
 <script>
-    window.addEventListener('load', function() {
+    window.addEventListener('DOMContentLoaded', function() {
         const loader = document.getElementById('pageLoader');
         document.body.classList.remove('is-loading');
         if (loader) {
@@ -1556,8 +1557,8 @@ header {
         }
 
         addAccountForm.addEventListener('submit', function() {
-            loader.classList.remove('hidden');
-            document.body.classList.add('is-loading');
+            // Allow form submission to save data to the database
+            // Ensure success message is displayed
         });
     });
 
