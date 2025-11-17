@@ -1,0 +1,6 @@
+[2025-11-01 23:51:30] 🔎 Query params: day=Saturday, now=23:51:30
+[2025-11-01 23:51:30] ✅ Fetched schedules for Saturday: 1
+[2025-11-01 23:51:30] 🚨 Marked Absent (id=115) → Faculty ID: 6, Subject ID: 17, Schedule ID: 22
+[2025-11-01 23:51:33] 🔎 Query params: day=Saturday, now=23:51:33
+[2025-11-01 23:51:33] ✅ Fetched schedules for Saturday: 1
+[2025-11-01 23:51:33] ⏭️ Auto absent already exists for schedule 22 (faculty 6). Skipping.

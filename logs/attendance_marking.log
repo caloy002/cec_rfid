@@ -1,0 +1,5 @@
+[2025-10-21 18:46:49] [INFO] Starting attendance status marking for 2025-10-21 (Tuesday)
+[2025-10-21 18:46:49] [INFO] Found 4 class schedules for Tuesday
+[2025-10-21 18:46:49] [INFO] Attendance already exists: Jelay C Credo - EET-101 (Status: Late)
+[2025-10-21 18:46:49] [INFO] Attendance already exists: Carlo  Casing - BSIT-102 (Status: Late)
+[2025-10-21 18:46:49] [ERROR] Error in attendance marking: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'status' in 'field list'

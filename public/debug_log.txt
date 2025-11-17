@@ -1,0 +1,26 @@
+=== Debug Log Created on 2025-10-10 23:36:51 ===
+[2025-10-10 23:36:51] === NEW RFID TAP ===
+[2025-10-10 23:36:51] POST Data: []
+[2025-10-10 23:36:51] ❌ Missing POST parameters
+[2025-10-10 23:38:50] === NEW RFID TAP ===
+[2025-10-10 23:38:50] POST Data: []
+[2025-10-10 23:38:50] ❌ Missing POST parameters
+[2025-10-10 23:38:56] === NEW RFID TAP ===
+[2025-10-10 23:38:56] POST Data: []
+[2025-10-10 23:38:56] ❌ Missing POST parameters
+[2025-10-10 23:39:55] === NEW RFID TAP ===
+[2025-10-10 23:39:55] POST Data: []
+[2025-10-10 23:39:55] Received Data → RFID:  | Reader:  | Subject: 
+[2025-10-10 23:39:55] Connecting to database...
+[2025-10-10 23:42:07] === NEW RFID TAP ===
+[2025-10-10 23:42:07] Incoming Data: {"rfid_uid":"6D301C06","reader_id":"R1001","subject_id":"20"}
+[2025-10-10 23:42:07] Received → RFID: 6D301C06 | Reader: R1001 | Subject: 20
+[2025-10-10 23:42:07] Connecting to database...
+[2025-10-10 23:45:54] === NEW RFID TAP ===
+[2025-10-10 23:45:54] Incoming Data: {"rfid_uid":"6D301C06","reader_id":"R1001","subject_id":"20"}
+[2025-10-10 23:45:54] Received → RFID: 6D301C06 | Reader: R1001 | Subject: 20
+[2025-10-10 23:45:54] Connecting to database...
+[2025-10-10 23:46:00] === NEW RFID TAP ===
+[2025-10-10 23:46:00] Incoming Data: {"rfid_uid":"6D301C06","reader_id":"R1001","subject_id":"20"}
+[2025-10-10 23:46:00] Received → RFID: 6D301C06 | Reader: R1001 | Subject: 20
+[2025-10-10 23:46:00] Connecting to database...

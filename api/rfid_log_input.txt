@@ -1,0 +1,175 @@
+2025-10-11 21:39:35 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 21:39:41 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 21:40:42 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 21:45:11 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 21:50:48 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 21:51:17 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 21:53:59 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 21:54:14 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 21:57:44 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+<?php
+// ==========================================================
+// 1. DATABASE CONNECTION
+// ==========================================================
+$host = '127.0.0.1';
+$db   = 'cec_attendance';
+$user = 'root';
+$pass = ''; // Change if needed
+$port = 3307; // Change to 3306 if that’s your MySQL default
+
+header('Content-Type: application/json');
+date_default_timezone_set('Asia/Manila');
+
+try {
+    $dsn = "mysql:host=$host;port=$port;dbname=$db;charset=utf8mb4";
+    $options = [
+        PDO::ATTR_ERRMODE            => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        PDO::ATTR_EMULATE_PREPARES   => false,
+    ];
+    $pdo = new PDO($dsn, $user, $pass, $options);
+} catch (PDOException $e) {
+    echo json_encode(['status' => 'error', 'message' => 'DB connection failed']);
+    exit;
+}
+
+// ==========================================================
+// 2. VALIDATE POST DATA
+// ==========================================================
+if (!isset($_POST['rfid_uid']) || !isset($_POST['reader_id'])) {
+    echo json_encode(['status' => 'error', 'message' => 'Missing parameters']);
+    exit;
+}
+
+$rfid_uid  = strtoupper(trim($_POST['rfid_uid']));
+$reader_id = strtoupper(trim($_POST['reader_id']));
+
+$log_timestamp = date('Y-m-d H:i:s');
+$day_of_week   = date('l');
+$current_time  = date('H:i:s');
+
+// ==========================================================
+// 3. MAIN LOGIC
+// ==========================================================
+try {
+    $pdo->beginTransaction();
+
+    // Step 1: Check RFID registration
+    $stmt = $pdo->prepare("SELECT faculty_id FROM rfid_tags WHERE rfid_uid = ?");
+    $stmt->execute([$rfid_uid]);
+    $rfid_data = $stmt->fetch();
+
+    if (!$rfid_data) {
+        $pdo->rollBack();
+        echo json_encode(['status' => 'error', 'message' => 'RFID UID not found']);
+        exit;
+    }
+
+    $faculty_id = $rfid_data['faculty_id'];
+
+    // Step 2: Check if the faculty has an active schedule right now
+    $sql = "SELECT subject_id, assigned_room, start_time, end_time 
+            FROM class_schedules 
+            WHERE faculty_id = ? 
+            AND reader_id = ? 
+            AND day_of_week = ? 
+            AND start_time <= ? 
+            AND end_time >= ?
+            LIMIT 1";
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute([$faculty_id, $reader_id, $day_of_week, $current_time, $current_time]);
+    $schedule = $stmt->fetch();
+
+    if (!$schedule) {
+        $pdo->rollBack();
+        echo json_encode([
+            'status' => 'error',
+            'type'   => 'NO_SCHEDULE',
+            'message'=> 'No active schedule found for this faculty at this time'
+        ]);
+        exit;
+    }
+
+    $subject_id   = $schedule['subject_id'];
+    $assigned_room = $schedule['assigned_room'];
+    $start_time   = $schedule['start_time'];
+
+    // Step 3: Determine attendance status (Present / Late)
+    $grace_period_minutes = 5;
+    $late_time = date('H:i:s', strtotime($start_time) + ($grace_period_minutes * 60));
+    $status = ($current_time <= $late_time) ? 'Present' : 'Late';
+    $log_type = 'IN';
+
+    // Step 4: Log attendance
+    $stmt = $pdo->prepare("INSERT INTO attendance_logs (faculty_id, subject_id, log_timestamp, status, log_type)
+                           VALUES (?, ?, ?, ?, ?)");
+    $stmt->execute([$faculty_id, $subject_id, $log_timestamp, $status, $log_type]);
+    $pdo->commit();
+
+    echo json_encode([
+        'status'      => 'success',
+        'message'     => 'Attendance logged successfully',
+        'faculty_id'  => $faculty_id,
+        'subject_id'  => $subject_id,
+        'status_text' => $status,
+        'room'        => $assigned_room
+    ]);
+} catch (PDOException $e) {
+    if ($pdo->inTransaction()) $pdo->rollBack();
+    echo json_encode(['status' => 'error', 'message' => 'Database operation failed']);
+}
+?>

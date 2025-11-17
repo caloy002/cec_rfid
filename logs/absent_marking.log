@@ -1,0 +1,8 @@
+[2025-10-21 18:20:43] [INFO] Starting absent marking process for Tuesday at 18:20:43
+[2025-10-21 18:20:43] [ERROR] Error in absent marking process: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')) <= ?
+            AND cs.faculty_id IS NOT NULL
+            AND cs.subjec...' at line 16
+[2025-10-21 18:21:34] [INFO] Starting absent marking process for Tuesday at 18:21:34
+[2025-10-21 18:21:34] [ERROR] Error in absent marking process: SQLSTATE[42000]: Syntax error or access violation: 1064 You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near ')) <= ?
+            AND cs.faculty_id IS NOT NULL
+            AND cs.subjec...' at line 16

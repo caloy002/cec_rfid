@@ -1,0 +1,350 @@
+2025-10-10 18:43:31 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-10 18:45:25 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-10 18:56:39 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-10 18:56:42 | Final Status: success | Message: ATTENTION: Attendance logged, but no class schedule found for today (Friday). Status defaulted to 'Logged (No Schedule)'. Email confirmation sent to caloycasing@gmail.com.
+2025-10-10 18:57:22 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-10 18:57:26 | Final Status: success | Message: ATTENTION: Attendance logged, but no class schedule found for today (Friday). Status defaulted to 'Logged (No Schedule)'. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 01:03:37 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 01:03:40 | Final Status: success | Message: Attendance logged successfully for Charles Jamer. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 01:04:20 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 01:04:23 | Final Status: success | Message: Attendance logged successfully for Charles Jamer. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 13:15:49 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:15:53 | Final Status: success | Message: Attendance logged successfully for Charles Jamer. Status: **Present**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 13:16:41 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:16:44 | Final Status: success | Message: Attendance logged successfully for Charles Jamer. Status: **Present**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 13:20:00 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:20:04 | Final Status: success | Message: Attendance logged successfully for Charles Jamer. Status: **Present**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 13:20:13 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:20:16 | Final Status: success | Message: Attendance logged successfully for Charles Jamer. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 13:20:34 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:20:37 | Final Status: success | Message: Attendance logged successfully for Charles Jamer. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 13:21:00 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:21:03 | Final Status: success | Message: Attendance logged successfully for Charles Jamer. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 13:26:48 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:26:48 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 13:26:52 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:26:52 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 13:27:06 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:27:10 | Final Status: success | Message: Attendance logged successfully for Charles Jamer. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 13:27:27 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:27:30 | Final Status: success | Message: Attendance logged successfully for Charles Jamer. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 13:35:26 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:35:26 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 13:35:30 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:35:30 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 13:40:43 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:40:43 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 13:41:16 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:41:16 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 13:48:29 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:48:29 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 13:48:38 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:48:41 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 13:52:20 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:52:20 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 13:52:27 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 13:52:31 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 14:04:15 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 14:04:18 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 14:04:32 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 14:04:36 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 14:06:43 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 14:06:47 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 14:12:57 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 14:13:01 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 14:25:22 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 14:25:22 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 14:25:33 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 14:25:37 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 14:44:53 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 14:44:53 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 14:45:03 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 14:45:07 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 15:07:07 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 15:07:07 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 15:07:19 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 15:07:23 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 15:10:36 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 15:10:36 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 15:10:43 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 15:10:46 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 20:27:39 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 20:27:43 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 20:27:49 | Received Data: Array
+(
+    [rfid_uid] => 33E42A39
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 20:27:49 | ERROR: DB ERROR: RFID UID **33E42A39** not found or not linked to a faculty. Check the `rfid_tags` table.
+2025-10-11 20:28:06 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 20:28:10 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 20:34:46 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 20:34:50 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 20:43:38 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 20:43:43 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 20:49:50 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 20:49:54 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 20:53:29 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 20:53:33 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
+2025-10-11 21:03:59 | Received Data: Array
+(
+    [rfid_uid] => 6D301C06
+    [reader_id] => R1001
+    [subject_id] => 20
+)
+
+2025-10-11 21:04:03 | Final Status: success | Message: Attendance logged successfully for Carlo Casing. Status: **Late**. Email confirmation sent to caloycasing@gmail.com.
